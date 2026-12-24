@@ -1,0 +1,55 @@
+{
+  "bilibili_queries": [
+    "AI变现", "AI副业", "AI搞钱", "AI赚钱项目", "AI智能体 接单", "AI视频带货",
+    "AI出海 赚钱", "AI工具 副业", "Coze 变现", "n8n 变现", "AI绘画 变现", "AI小程序 赚钱"
+  ],
+  "github_queries": [
+    "ai saas boilerplate", "ai automation agency", "ai side hustle", "ai wrapper saas",
+    "ai lead generation", "ai content repurposing", "ai faceless video", "ai agent marketplace",
+    "ai micro saas", "gpt saas", "ai newsletter", "ai course funnel"
+  ],
+  "hn_queries": ["AI side project", "AI SaaS", "AI automation", "AI wrapper", "AI agent business"],
+  "google_news_queries": [
+    {"q": "AI副业 when:2d", "hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans", "tag": "资讯"},
+    {"q": "AI变现 OR AI搞钱 when:2d", "hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans", "tag": "资讯"},
+    {"q": "site:xiaohongshu.com AI副业 OR AI变现 when:7d", "hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans", "tag": "小红书(索引)"},
+    {"q": "site:x.com \"AI side hustle\" when:2d", "hl": "en-US", "gl": "US", "ceid": "US:en", "tag": "X(索引)"},
+    {"q": "site:x.com (\"AI SaaS\" OR \"AI automation agency\" OR \"MRR\") when:2d", "hl": "en-US", "gl": "US", "ceid": "US:en", "tag": "X(索引)"},
+    {"q": "AI side hustle when:1d", "hl": "en-US", "gl": "US", "ceid": "US:en", "tag": "资讯"},
+    {"q": "AI automation agency when:2d", "hl": "en-US", "gl": "US", "ceid": "US:en", "tag": "资讯"},
+    {"q": "AI monetization tool pricing when:2d", "hl": "en-US", "gl": "US", "ceid": "US:en", "tag": "资讯"}
+  ],
+  "keywords_zh": [
+    "AI变现", "AI副业", "AI搞钱", "AI赚钱", "变现", "副业", "搞钱", "接单", "带货", "出海",
+    "月入", "营收", "客单价", "定价", "报价", "私域", "获客", "一人公司", "智能体", "数字人",
+    "AI绘画", "AI视频", "AI写作", "AI工具", "AI小程序", "coze", "n8n", "workflow", "自动化",
+    "知识付费", "课程", "代做", "服务", "中介", "套利"
+  ],
+  "keywords_en": [
+    "ai side hustle", "ai saas", "ai automation", "automation agency", "ai agency", "wrapper",
+    "mrr", "revenue", "monetize", "monetization", "pricing", "client", "freelance", "lead gen",
+    "lead generation", "faceless", "newsletter", "micro saas", "indie hacker", "side project",
+    "profit", "income", "paying customers", "subscription", "boilerplate", "api", "agent"
+  ],
+  "ai_tokens": [
+    "ai", "gpt", "chatgpt", "claude", "cursor", "midjourney", "sora", "coze", "n8n", "dify",
+    "agent", "llm", "aigc", "智能体", "大模型", "人工智能", "自动化", "数字人", "comfyui"
+  ],
+  "money_tokens": [
+    "变现", "副业", "搞钱", "赚钱", "接单", "带货", "出海", "月入", "营收", "客单价", "定价",
+    "报价", "私域", "获客", "知识付费", "代做", "套利", "mrr", "revenue", "monetiz", "pricing",
+    "profit", "income", "side hustle", "client", "freelance", "agency", "paying", "subscription",
+    "cash", "money", "$"
+  ],
+  "negative_filters": [
+    "招聘", "求职", "内推", "实习", "校招", "社招", "纯美图", "壁纸", "AI换脸", "盗版", "破解",
+    "博彩", "杀猪盘", "刷单", "拉人头", "资金盘", "传销"
+  ],
+  "reddit_subs": ["SideProject", "SaaS", "Entrepreneur", "artificial"],
+  "x_login_queries": [
+    "AI side hustle", "AI automation agency", "AI SaaS MRR", "AI monetization", "faceless AI channel"
+  ],
+  "xhs_login_queries": [
+    "AI副业", "AI变现", "AI搞钱", "AI工具变现", "AI智能体接单", "AI视频带货"
+  ]
+}
