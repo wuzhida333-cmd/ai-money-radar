@@ -14,8 +14,10 @@ GitHub Actions（每小时 :07，免费）
         ↓ prefilter（AI 词 + 赚钱词）+ 去重
   data/inbox/YYYY-MM-DD.jsonl + data/seen.json
 
-本机登录态采集（可选，Playwright + 本机 Chrome，设备在线时跑）
-  └─ X / 小红书 → 同一 inbox 格式
+本机登录态采集（可选，Agent Reach 复用本机 Chrome 登录；设备在线时跑）
+  ├─ X 站内搜索（真正登录态）
+  └─ 小红书站内搜索（未登录时自动回退公开网页摘要）
+        ↓ 同一 inbox 格式
 
 豆包云端定时任务（每天 09:10 / 13:10 / 18:10 / 21:10）
   └─ 读 inbox → 去重 → 按 rubric/scoring.md 打分 → 写飞书多维表格 → 21:10 发日报 → 处理「深挖」
@@ -38,7 +40,8 @@ radar/
     producthunt.py           # Product Hunt
     googlenews.py            # Google News（含 X/小红书索引）
     browser_login.py         # 本机 Chrome 持久化 Profile
-    x_login.py / xhs_login.py# X / 小红书 登录态采集
+    agent_reach.py           # 首选：Agent Reach（复用本机 Chrome 登录，X 站内搜索 + 小红书）
+    x_login.py / xhs_login.py# 备用：X / 小红书 登录态采集
 data/inbox/YYYY-MM-DD.jsonl  # 每小时新增候选（北京时间日期）
 data/seen.json               # 已采集去重指纹
 .github/workflows/collect.yml# 每小时定时采集 + 自动提交
@@ -53,6 +56,35 @@ python -m radar.run_collect --sources cloud --max-new 70  # 写入 data/inbox
 ```
 
 ## 登录态采集（X / 小红书，仅本机）
+
+### 方式 A（推荐）：Agent Reach，复用本机 Chrome 已有登录态
+
+基于开源项目 [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)（MIT，只读），装一次即可：
+
+```powershell
+# 1) 安装（Windows）
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip
+agent-reach setup
+
+# 2) 添加渠道（首次会打开 Chrome 扩展商店，点「添加至 Chrome」→「添加扩展程序」）
+agent-reach add twitter
+agent-reach add xiaohongshu
+
+# 3) 复用日常 Chrome 的登录态（不会读取或输出 Cookie 内容）
+agent-reach browser profiles
+agent-reach browser use <你的日常Chrome的 profile id>
+agent-reach login twitter --import-existing
+# 小红书若没在 Chrome 登录过，执行下面这条后扫码一次：
+agent-reach login xiaohongshu
+```
+
+采集：`python -m radar.run_collect --sources login --max-new 40`
+（会先跑 `agent_reach.py`：X 走站内搜索；小红书已登录走站内搜索，未登录自动回退公开网页摘要。）
+
+> 本机补丁说明：Windows 无头模式下 X 会把 `HeadlessChrome` UA 拦成 403，Agent Reach 已把无头 UA 改为普通 Chrome UA，并修复了 ffmpeg 符号链接回退。升级 Agent Reach 后如 X 报 `Failed to fetch`，需要重新应用这两处补丁。
+
+### 方式 B（备用）：Playwright 自带登录窗
 
 1. `pip install -r requirements-login.txt`（需要本机装有 Chrome）。
 2. 首次扫码登录（建议用小号）：
