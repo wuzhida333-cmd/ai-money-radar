@@ -47,10 +47,31 @@ def login_flow(url: str, hint: str) -> None:
         except Exception:  # noqa: BLE001
             pass
     print("请在打开的 Chrome 窗口中完成扫码登录；登录成功后回到这里按 Enter 保存并关闭。")
+    print("（如果是后台启动没有交互终端，脚本会自动检测登录 Cookie 并保存，默认最多等 180 秒，可用环境变量 RADAR_LOGIN_WAIT 调整。）")
     try:
-        input()
-    except EOFError:
-        pass
-    context.close()
-    pw.stop()
+        if sys.stdin is not None and sys.stdin.isatty():
+            try:
+                input()
+            except EOFError:
+                pass
+        else:
+            import time
+            wait_seconds = int(os.environ.get("RADAR_LOGIN_WAIT", "180"))
+            print(f"未检测到交互终端：自动检测登录态，最多等待 {wait_seconds} 秒……")
+            deadline = time.time() + wait_seconds
+            login_cookie_names = {"auth_token", "web_session", "sessionid"}
+            while time.time() < deadline:
+                time.sleep(3)
+                try:
+                    names = {c.get("name", "") for c in context.cookies()}
+                    if names & login_cookie_names:
+                        print(f"检测到登录 Cookie：{sorted(names & login_cookie_names)}，已保存登录态。")
+                        break
+                except Exception:  # noqa: BLE001
+                    pass
+            else:
+                print("等待超时，未检测到登录 Cookie；登录态可能未保存，可重新运行登录命令。")
+    finally:
+        context.close()
+        pw.stop()
     print(f"登录态已保存在本机：{PROFILE_DIR}")
