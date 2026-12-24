@@ -80,15 +80,27 @@ def run(sources: str, max_new: int, dry_run: bool, login: bool) -> int:
                 # login flows are interactive; run one at a time
                 print("请先在终端完成登录：python -m radar.run_collect --login-only x")
                 return 0
-            for name, mod in (("x_login", x_login), ("xhs_login", xhs_login)):
-                try:
-                    items, note = mod.collect()
-                except SystemExit as exc:
-                    items, note = [], str(exc)
-                except Exception as exc:  # noqa: BLE001
-                    items, note = [], f"crash: {type(exc).__name__}: {exc}"
+            # Preferred: Agent Reach (reuses the login already in the user's own Chrome).
+            try:
+                from .collectors import agent_reach
+                items, note = agent_reach.collect()
                 raw.extend(items)
-                notes.append(f"{name}: got={len(items)} note={note}")
+                notes.append(f"agent_reach: got={len(items)} note={note}")
+                reach_ok = "not installed" not in note
+            except Exception as exc:  # noqa: BLE001
+                notes.append(f"agent_reach crash: {type(exc).__name__}: {exc}")
+                reach_ok = False
+            # Fallback: the old Playwright collectors (need the user to scan once in their own window).
+            if not reach_ok:
+                for name, mod in (("x_login", x_login), ("xhs_login", xhs_login)):
+                    try:
+                        items, note = mod.collect()
+                    except SystemExit as exc:
+                        items, note = [], str(exc)
+                    except Exception as exc:  # noqa: BLE001
+                        items, note = [], f"crash: {type(exc).__name__}: {exc}"
+                    raw.extend(items)
+                    notes.append(f"{name}: got={len(items)} note={note}")
 
     # prefilter + dedupe
     dedup: dict[str, dict] = {}
