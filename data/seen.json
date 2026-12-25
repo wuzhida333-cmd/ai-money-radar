@@ -1328,5 +1328,40 @@
   "source": "googlenews",
   "title": "After big tech careers, AI startup founders now face monetization hurdles",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWHJqUTEyQ0E4d2pESW1zVmt5OUs5S2RXSkZZVUNTcHNfQXc0SjNFOFhGeHlMT0RCV2VKdHBFZHRCREZCcHlHUjgtVWVBcndna3R6dmFHSWtIcHJ2ZjI4eDZPYnVFVGZIcUpiMTNQMzEyUklxSnd2MHgxQWp3Y2w5ZUYzNUl3VldMVkRwX3lsM1hvVC1EN20zUjc5ZEZHcWNM?oc=5"
+ },
+ "7b379192927e": {
+  "first_seen": "2026-12-25T21:18:17Z",
+  "date": "2026-12-26",
+  "source": "hackernews",
+  "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+  "url": "https://news.ycombinator.com/item?id=51050933"
+ },
+ "dce167fd6f6b": {
+  "first_seen": "2026-12-25T21:18:17Z",
+  "date": "2026-12-26",
+  "source": "hackernews",
+  "title": "Show HN: Stylus – agentic vector graphics editor",
+  "url": "https://stylus.dev/"
+ },
+ "2f6a410f898b": {
+  "first_seen": "2026-12-25T21:18:31Z",
+  "date": "2026-12-26",
+  "source": "googlenews",
+  "title": "外贸率先跑出AI赚钱样本！1688新年再推三大出海通路__新快网",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PQ000MzRlMkRTYmlEN0ZIS2hVYzBxTUxUTG1oZF9zXzlna1JYRFRvdjBkZHZBNlFBM3EtZlJuaXM0WjJlbTRUYU53VmM4MmVFeWlFVW9R?oc=5"
+ },
+ "722dc7ec6438": {
+  "first_seen": "2026-12-25T21:18:08Z",
+  "date": "2026-12-26",
+  "source": "github",
+  "title": "xinpengdr/awesome-ai-ecommerce-tools — A curated awesome list of AI tools, platforms, and ",
+  "url": "https://github.com/xinpengdr/awesome-ai-ecommerce-tools"
+ },
+ "5594d2076dd3": {
+  "first_seen": "2026-12-25T21:18:21Z",
+  "date": "2026-12-26",
+  "source": "hackernews",
+  "title": "Show HN: AI Self Portraits in SVG",
+  "url": "https://aiselfsvgs.com/"
  }
 }
