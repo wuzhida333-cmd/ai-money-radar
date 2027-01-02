@@ -3771,5 +3771,82 @@
   "source": "producthunt",
   "title": "Memo",
   "url": "https://www.producthunt.com/products/memo-20"
+ },
+ "51397990d30d": {
+  "first_seen": "2027-01-02T19:23:26Z",
+  "date": "2027-01-03",
+  "source": "hackernews",
+  "title": "Tell HN: Going back to hand coding feels great in 2027",
+  "url": "https://news.ycombinator.com/item?id=51162049"
+ },
+ "42be7facf08e": {
+  "first_seen": "2027-01-02T19:23:13Z",
+  "date": "2027-01-03",
+  "source": "github",
+  "title": "fleixweb/superleads — 外贸客户开发 AI 技能包：批量找客户、单一客户背调、出海市场分析。支持 Claude Code / Codex /   ChatGPT",
+  "url": "https://github.com/fleixweb/superleads"
+ },
+ "1a82b86fc18b": {
+  "first_seen": "2027-01-02T19:22:45Z",
+  "date": "2027-01-03",
+  "source": "bilibili",
+  "title": "28岁靠Ai做编程！接单战绩+4.2W！附接单平台和籽料教程！Ai直接搞定✅️新手也能轻松学会的编程技巧！Ai编程工具+全套教程+变现接单资源平台！拿走不谢",
+  "url": "https://www.bilibili.com/video/BV1VU2DzvEkA"
+ },
+ "da1cf28863da": {
+  "first_seen": "2027-01-02T19:22:45Z",
+  "date": "2027-01-03",
+  "source": "bilibili",
+  "title": "豆包+Suno+汽水夯爆了，靠AI写歌已收获6.4W！附工具教程！一键出歌！普通人也能用Ai音乐轻松变现！用到的工具+过审变现指南+全套suno教程也都整好啦",
+  "url": "https://www.bilibili.com/video/BV15m2DzKEqm"
+ },
+ "f9c6eb6e5fa5": {
+  "first_seen": "2027-01-02T19:22:45Z",
+  "date": "2027-01-03",
+  "source": "bilibili",
+  "title": "靠Ai制作歌曲上传平台都过啦！结算已收获💰！附工具教程！音乐小白也能学会的Ai音乐教学！完整的Ai音乐工具及过审变现指南+全套suno教程也都整好啦",
+  "url": "https://www.bilibili.com/video/BV1rb2xzGEG1"
+ },
+ "cecac1490e01": {
+  "first_seen": "2027-01-02T19:22:49Z",
+  "date": "2027-01-03",
+  "source": "bilibili",
+  "title": "各行各业都在亏钱，那到底是谁在赚钱呢？",
+  "url": "https://www.bilibili.com/video/BV1uemgz2Ehu"
+ },
+ "a5d9b197b9dd": {
+  "first_seen": "2027-01-02T19:23:27Z",
+  "date": "2027-01-03",
+  "source": "hackernews",
+  "title": "Ask HN: Give CPA consent to use LLMs tools to assist in tax prep?",
+  "url": "https://news.ycombinator.com/item?id=51160133"
+ },
+ "959bb0f77dc8": {
+  "first_seen": "2027-01-02T19:22:54Z",
+  "date": "2027-01-03",
+  "source": "bilibili",
+  "title": "AI剧情带货：商品自然融入剧情，不硬广也能拍出好视频！",
+  "url": "https://www.bilibili.com/video/BV1SM2vz2E5W"
+ },
+ "b7bcc66ed60b": {
+  "first_seen": "2027-01-02T19:23:34Z",
+  "date": "2027-01-03",
+  "source": "googlenews",
+  "title": "How to actually fix your life in 1 day (with AI) Just 1 day could put your life on a compl",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrUFNZazV4Y1RoX3JYVFJpWW1yTk56U0VuQ0UzQV9YSGZ4OGtSWC1Fb0JiREVoM3lEZmZQQU1SdDBURnRSbmJnd0lXQk4tY1BVWFJVVlpfY09zSUlsWmFwMnBJcER3UQ?oc=5"
+ },
+ "73d36ef09c1e": {
+  "first_seen": "2027-01-02T19:23:35Z",
+  "date": "2027-01-03",
+  "source": "googlenews",
+  "title": "X has completely distorted what success looks like for indie iOS developers. A small iOS a",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wZnFFTFpTVkMydGx4SlVEc1hLVTlOQUJ5cEt3SXlQOVJzbDcxMXNzRFI1TTNvS3k4eklqdnFPbkVKdW9mWjVGWm9nTXB1d2tITDd3ZDFFaEtlcTY2Z3d3UjhB?oc=5"
+ },
+ "6e3c0520d682": {
+  "first_seen": "2027-01-02T19:23:39Z",
+  "date": "2027-01-03",
+  "source": "googlenews",
+  "title": "OpenAI Expands ChatGPT Monetization With Visual Ads And Branding Tools",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSjlkZEtTbGVaV0ljT3EtT0VrX0MyVkVWLWw4ZXlQR2d0dnFBVll1SVNfTml3MDdqSDVYVEt2d21rS2FQaWwwZUJQY2N1U0lVbWdoTTJTSEF4STNkY0NBRy05NzgwRkJ5N0VrbTA4WGY0d1R4QzM4dElUNV9hWnhybFZqSkwwTHUtOWtQdV9FcHpUQ1hfbldjRS1xOUJzT2d4ZE8zd3NYQjBMWTN0MG12UEloa25tRVNYVUFRamNXQ2tSWnZ1WVk0bUVsb1A3V0tWd3c?oc=5"
  }
 }
